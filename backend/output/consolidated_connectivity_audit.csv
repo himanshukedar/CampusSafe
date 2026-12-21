@@ -1,0 +1,33 @@
+component_id,nodes,edges,nodes_inside_campus,highway_types,osm_ids,access_tags,nearest_main_network_m,investigation_status
+2,9,16,0,track,"1184617288, 1184617290, 1184617291, 1184617294",Untagged,52.1,Pending
+3,4,6,0,footway,"387319556, 387319557",Untagged,161.23,Pending
+4,4,6,0,footway,"387322141, 387322142",Untagged,21.39,Pending
+5,4,6,4,service,"876451118, 1058893367, 1201595811",Untagged,266.82,Pending
+6,4,6,4,footway,"1069557529, 1069557533",Untagged,196.73,Pending
+7,3,4,0,residential,28464921,Untagged,694.25,Pending
+8,3,4,0,service,"463398788, 463400218",no,59.11,Pending
+9,2,2,2,"footway, residential","1058895737, 1058895738, 1058895739",Untagged,239.97,Pending
+10,2,2,0,footway,314142200,Untagged,52.65,Pending
+11,2,2,0,service,314142225,Untagged,23.93,Pending
+12,2,2,2,residential,1044624266,Untagged,172.68,Pending
+13,2,2,0,footway,466812479,Untagged,42.86,Pending
+14,2,2,0,service,554219948,Untagged,116.41,Pending
+15,2,2,0,footway,629073781,Untagged,185.11,Pending
+16,2,2,0,path,"697856920, 744141445",Untagged,7.29,Pending
+17,2,2,2,footway,855295882,no,260.92,Pending
+18,2,2,2,footway,856300189,no,286.15,Pending
+19,2,2,2,footway,856317004,Untagged,33.24,Pending
+20,2,2,0,residential,993976054,Untagged,50.37,Pending
+21,2,2,2,service,1150930035,Untagged,243.9,Pending
+22,2,2,2,service,1150930036,Untagged,229.62,Pending
+23,2,2,2,footway,1150930050,Untagged,338.6,Pending
+24,2,2,0,service,"1304610695, 1304610696",Untagged,81.28,Pending
+25,1,0,0,,,Untagged,30.12,Pending
+26,1,0,0,,,Untagged,20.1,Pending
+27,1,0,0,,,Untagged,81.23,Pending
+28,1,0,0,,,Untagged,47.39,Pending
+29,1,0,0,,,Untagged,243.24,Pending
+30,1,0,0,,,Untagged,97.3,Pending
+31,1,0,0,,,Untagged,97.19,Pending
+32,1,0,0,,,Untagged,106.53,Pending
+33,1,0,0,,,Untagged,81.35,Pending

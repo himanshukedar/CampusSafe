@@ -1,0 +1,14 @@
+component_id,campus_nodes,internal_edges,node_ids,osm_ids,external_connection_count,external_node_ids,connected_to_main_network,classification,field_verification
+1,4,6,"9816948126, 9816948127, 9816948128, 9816948145","1069557529, 1069557533",0,,False,No direct external graph connection,Required
+2,4,6,"8157208568, 8157208575, 9729677413, 11140273263","1058893367, 1201595811, 876451118",0,,False,No direct external graph connection,Required
+3,2,2,"10706521865, 10706521870",1150930035,0,,False,No direct external graph connection,Required
+4,2,2,"297476492, 9729771241","1058895737, 1058895738, 1058895739",0,,False,No direct external graph connection,Required
+5,2,2,"10706521871, 10706521872",1150930036,0,,False,No direct external graph connection,Required
+6,2,2,"7976112991, 7984262548",855295882,0,,False,No direct external graph connection,Required
+7,2,2,"3470872675, 9611986456",1044624266,0,,False,No direct external graph connection,Required
+8,2,2,"7984338117, 7984338118",856300189,0,,False,No direct external graph connection,Required
+9,2,2,"10706542150, 10706542151",1150930050,0,,False,No direct external graph connection,Required
+10,2,2,"7984466632, 7984466634",856317004,0,,False,No direct external graph connection,Required
+11,1,0,297474849,,2,2852264834,True,Connected to main network via outside nodes,Required
+12,1,2,8157208547,"876451112, 876451113",2,4952309121,True,Connected to main network via outside nodes,Required
+13,1,0,7274261868,,6,"320130061, 2670147913, 7274261867",True,Connected to main network via outside nodes,Required

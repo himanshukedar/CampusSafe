@@ -1,0 +1,22 @@
+[
+    {
+        "id": "HZ-9DA185BF",
+        "title": "broken streetlight",
+        "location": "VNIT Academic block B",
+        "category": "Infrastructure",
+        "severity": "Medium",
+        "description": "ABC",
+        "status": "Pending",
+        "date": "20 Dec 2026"
+    },
+    {
+        "id": "HZ-52FDEFF1",
+        "title": "Damaged Footpath",
+        "location": "VNIT Academic block",
+        "category": "Infrastructure",
+        "severity": "High",
+        "description": "Footpath is damaged and may cause difficulty for pedestrians.",
+        "status": "In Progress",
+        "date": "20 Dec 2026"
+    }
+]

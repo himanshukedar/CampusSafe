@@ -1,0 +1,2 @@
+component_id,footway_osm_id,nearby_road_osm_id,nearby_road_name,road_type,footway_surface,road_surface,nearest_distance_m,sidewalk_tag,crossing_tag,access_status,finding,verification_status
+10,856317004,264883963,,secondary,compacted,concrete,5.39,Untagged,Untagged,Unverified,Potential pedestrian connectivity gap,Requires Field Verification
